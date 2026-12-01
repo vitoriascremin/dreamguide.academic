@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Produtividade Pessoal e Trabalho</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Olá! <span id="saudacao"></span></h1>
+      <div id="motivacao" class="motivacao"></div>
+      <button id="botao-tema">Mudar Tema</button>
+    </header>
+
+    <section class="mascote-area">
+      <h2>Seu Mascote</h2>
+      <div id="mascote">🐣</div>
+      <div>Dias de uso consistente: <span id="dias-constancia">0</span></div>
+    </section>
+
+    <section class="produtividade">
+      <h2>Metas e Progresso</h2>
+      <div class="areas">
+        <div class="area" id="area-pessoal">
+          <h3>Pessoal</h3>
+          <label>Meta 1 (Autocuidado): <input type="number" min="0" max="100" class="progresso" data-area="pessoal" data-meta="1" value="0" />%</label>
+          <label>Meta 2 (Autocuidado): <input type="number" min="0" max="100" class="progresso" data-area="pessoal" data-meta="2" value="0" />%</label>
+          <label>Meta 3 (Autocuidado): <input type="number" min="0" max="100" class="progresso" data-area="pessoal" data-meta="3" value="0" />%</label>
+          <div>Progresso médio: <span id="progresso-pessoal">0</span>%</div>
+        </div>
+        <div class="area" id="area-trabalho">
+          <h3>Trabalho</h3>
+          <label>Objetivos: <input type="number" min="0" max="100" class="progresso" data-area="trabalho" data-meta="1" value="0" />%</label>
+          <label>Conteúdos Estudados: <input type="number" min="0" max="100" class="progresso" data-area="trabalho" data-meta="2" value="0" />%</label>
+          <label>Percentual de Aproveitamento: <input type="number" min="0" max="100" class="progresso" data-area="trabalho" data-meta="3" value="0" />%</label>
+          <div>Progresso médio: <span id="progresso-trabalho">0</span>%</div>
+        </div>
+      </div>
+      <div class="progresso-total">
+        Produtividade total (média): <span id="progresso-total">0</span>%
+      </div>
+
+      <section class="controle-horas">
+        <h3>Controle de Horas Estudadas/Trabalhadas</h3>
+        <label>Horas hoje: <input type="number" min="0" max="24" id="horas-dia" value="0" /></label>
+        <button id="salvar-horas">Salvar horas</button>
+        <div id="relatorio-horas">
+          Total de horas (registradas): <span id="total-horas">0</span>
+        </div>
+      </section>
+    </section>
+
+    <section class="agenda">
+      <h2>Agenda Virtual</h2>
+      <form id="form-agenda">
+        <input type="date" id="data-evento" required />
+        <input type="text" id="descricao-evento" placeholder="Descrição do evento" required />
+        <button type="submit">Adicionar Evento</button>
+      </form>
+      <ul id="lista-eventos"></ul>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,122 @@
+:root {
+  --cor-fundo-claro: #fefefe;
+  --cor-texto-claro: #222;
+  --cor-fundo-escuro: #222;
+  --cor-texto-escuro: #eee;
+  --cor-acento: #3b82f6;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0; padding: 0;
+  background-color: var(--cor-fundo-claro);
+  color: var(--cor-texto-claro);
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.container {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 1rem;
+}
+
+header {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-bottom: 2rem;
+}
+
+.motivacao {
+  font-style: italic;
+  margin-top: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+button#botao-tema {
+  padding: 0.5rem 1rem;
+  border: none;
+  background-color: var(--cor-acento);
+  color: white;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.mas
+
+cote-area, .produtividade, .agenda {
+  margin-bottom: 2rem;
+  border: 1px solid #ddd;
+  padding: 1rem;
+  border-radius: 6px;
+}
+
+h2, h3 {
+  margin-top: 0;
+}
+
+.areas {
+  display: flex;
+  gap: 2rem;
+  justify-content: space-between;
+}
+
+.area {
+  flex: 1;
+}
+
+.area label {
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+input[type="number"] {
+  width: 60px;
+  margin-left: 5px;
+}
+
+.progresso-total {
+  margin-top: 1rem;
+  font-weight: bold;
+}
+
+#mascote {
+  font-size: 5rem;
+  text-align: center;
+  margin: 1rem 0;
+}
+
+button#salvar-horas {
+  margin-left: 10px;
+  padding: 4px 10px;
+  background-color: var(--cor-acento);
+  color: white;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+ul#lista-eventos {
+  margin-top: 1rem;
+  list-style: none;
+  padding-left: 0;
+  max-height: 150px;
+  overflow-y: auto;
+  border-top: 1px solid #ccc;
+}
+
+ul#lista-eventos li {
+  padding: 0.3rem 0;
+  border-bottom: 1px solid #eee;
+}
+
+/* Tema escuro */
+body.dark {
+  background-color: var(--cor-fundo-escuro);
+  color: var(--cor-texto-escuro);
+}
+
+body.dark button#botao-tema {
+  background-color: #63a4ff;
+}
+
